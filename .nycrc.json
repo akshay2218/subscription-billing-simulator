@@ -1,0 +1,1 @@
+{ "all": true, "extension": [".ts"], "include": ["src/**/*.ts"], "exclude": ["test/**", "**/*.spec.ts"], "reporter": ["text", "lcov"], "sourceMap": true, "instrument": true, "cache": true }
